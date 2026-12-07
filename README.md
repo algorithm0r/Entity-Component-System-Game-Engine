@@ -1,6 +1,6 @@
-# Empty Game Engine (TCSS 491)
+# Entity Component System Game Engine (TCSS 491)
 
-This is the starting point for your game in TCSS 491. It is a small engine for browser games written in plain JavaScript on an HTML canvas. There is no build step and nothing to install, so the game runs anywhere a browser can open `index.html` (including GitHub Pages). The engine is organized as an Entity-Component-System, or ECS. This document explains that pattern for someone who has never seen it, and then shows you how to grow the example into your own game.
+This is the starting point for your game in TCSS 491. It is a small engine for browser games written in plain JavaScript on an HTML canvas. There is no build step and nothing to install, so the game runs anywhere a browser can open `index.html` (including GitHub Pages). The engine is organized as an Entity-Component-System, or ECS. This document explains that pattern for someone who has never seen it, and then shows you how to grow the example into your own game. If you prefer to build your game from objects that each have their own `update` and `draw` methods, the [Object-Oriented Game Engine](https://github.com/algorithm0r/Object-Oriented-Game-Engine) is the same engine without ECS.
 
 If you open `index.html` you will see a blue square in the middle of a 1024x768 canvas. You can move it with the arrow keys, with WASD, or with a game controller. The square is the whole example (one entity, its four components and three systems in `entities/`, `components/` and `systems/`), and the rest of the repository is the engine.
 
