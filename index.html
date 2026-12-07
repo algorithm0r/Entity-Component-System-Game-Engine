@@ -1,17 +1,33 @@
-﻿
 <!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8">
     <title>Game Project Title Goes Here</title>
-  
+
+    <!-- Engine -->
     <script type="text/javascript" src="./assetmanager.js"></script>
     <script type="text/javascript" src="./timer.js"></script>
     <script type="text/javascript" src="./gameengine.js"></script>
     <script type="text/javascript" src="./util.js"></script>
+
+    <!-- Components -->
+    <script type="text/javascript" src="./components/position.js"></script>
+    <script type="text/javascript" src="./components/velocity.js"></script>
+    <script type="text/javascript" src="./components/playercontrolled.js"></script>
+    <script type="text/javascript" src="./components/box.js"></script>
+
+    <!-- Systems -->
+    <script type="text/javascript" src="./systems/playerinput.js"></script>
+    <script type="text/javascript" src="./systems/movement.js"></script>
+    <script type="text/javascript" src="./systems/render.js"></script>
+
+    <!-- Entities -->
+    <script type="text/javascript" src="./entities/player.js"></script>
+
+    <!-- Start the game (always last) -->
     <script type="text/javascript" src="./main.js"></script>
 </head>
 <body>
-    <canvas id="gameWorld" width="1024" height="768" style="background: white; border: 1px solid black" tabindex="0" autofocus></canvas>
+    <canvas id="gameWorld" width="1024" height="768" style="background: white; border: 1px solid black" tabindex="0"></canvas>
 </body>
 </html>
